@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Explore our cab booking services – outstation, local rentals, airport transfers, and corporate travel solutions." />
+  <title>Our Services – Techfinitys</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚖</text></svg>">
+  <style>
+    .service-detail-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 40px;
+      margin-top: 60px;
+    }
+
+    .service-detail-card {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 40px;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid rgba(0, 0, 0, 0.05);
+      transition: var(--transition);
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .service-detail-card:hover {
+      transform: translateY(-8px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .service-detail-icon {
+      font-size: 3.5rem;
+    }
+
+    .service-detail-title {
+      font-family: 'Poppins', sans-serif;
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    .service-detail-desc {
+      color: var(--gray-500);
+      line-height: 1.8;
+    }
+
+    .service-features {
+      list-style: none;
+      padding: 0;
+    }
+
+    .service-features li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+      font-size: 0.95rem;
+      color: var(--gray-700);
+    }
+
+    .service-features li::before {
+      content: '✓';
+      color: var(--gold-dark);
+      font-weight: 700;
+    }
+
+    .pricing-table-wrap {
+      overflow-x: auto;
+      margin-top: 60px;
+    }
+
+    .pricing-table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--white);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+    }
+
+    .pricing-table th {
+      background: var(--navy);
+      color: var(--white);
+      padding: 20px;
+      text-align: left;
+      font-family: 'Poppins', sans-serif;
+      font-weight: 600;
+    }
+
+    .pricing-table td {
+      padding: 18px 20px;
+      border-bottom: 1px solid var(--gray-100);
+      font-size: 0.95rem;
+      color: var(--gray-700);
+    }
+
+    .pricing-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .pricing-table tr:hover {
+      background: var(--gray-50);
+    }
+
+    .price-call {
+      color: var(--gold-dark);
+      font-weight: 700;
+    }
+
+    @media (max-width: 768px) {
+      .service-detail-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-icon">🚖</div>
+        <div class="logo-text">
+          <div class="brand">TechFinitys</div>
+          <div class="tagline">Premium Travels</div>
+        </div>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html" class="active">Services</a>
+        <a href="tours.html">Tours</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <a href="contact.html" class="btn btn-gold nav-cta btn-sm">📞 Book Now</a>
+      <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="index.html">🏠 Home</a>
+    <a href="about.html">🏢 About Us</a>
+    <a href="services.html">🚗 Services</a>
+    <a href="tours.html">🗺️ Tour Packages</a>
+    <a href="contact.html">📞 Contact</a>
+    <a href="contact.html" class="btn btn-gold">Book Your Ride</a>
+  </div>
+
+  <!-- PAGE HERO -->
+  <div class="page-hero">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Home</a><span>/</span>Our Services</div>
+      <h1>Our <span>Premium Services</span></h1>
+      <p>Flexible, reliable, and comfortable travel solutions tailored to your unique needs.</p>
+    </div>
+  </div>
+
+  <!-- SERVICES DETAILS -->
+  <section class="section-pad">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">What We Offer</div>
+        <h2 class="section-title">Comprehensive <span>Travel Solutions</span></h2>
+        <p class="section-desc">From daily commutes to spiritual pilgrimages, we have the perfect ride for you.</p>
+      </div>
+
+      <div class="service-detail-grid">
+        <!-- Outstation -->
+        <div class="service-detail-card reveal d1">
+          <div class="service-detail-icon">🛣️</div>
+          <h3 class="service-detail-title">One-Way & Outstation Cabs</h3>
+          <p class="service-detail-desc">Travel between cities with ease. Whether it's a one-way drop or a multi-day
+            round trip, our outstation services provide the ultimate freedom and comfort.</p>
+          <ul class="service-features">
+            <li>Door-to-door pickup and drop</li>
+            <li>Clean, well-maintained vehicles</li>
+            <li>Experienced highway drivers</li>
+            <li>Transparent one-way fares</li>
+          </ul>
+          <a href="contact.html" class="btn btn-gold btn-sm">Book Outstation</a>
+        </div>
+
+        <!-- Local Rental -->
+        <div class="service-detail-card reveal d2">
+          <div class="service-detail-icon">🏙️</div>
+          <h3 class="service-detail-title">Local Hourly Rentals</h3>
+          <p class="service-detail-desc">Need a car for a few hours or a full day within the city? Our hourly rental
+            packages are perfect for shopping, business meetings, or local sightseeing.</p>
+          <ul class="service-features">
+            <li>Flexible 4h, 8h, or 12h packages</li>
+            <li>Unlimited stops within city limits</li>
+            <li>Professional, courteous chauffeurs</li>
+            <li>Best for busy schedules</li>
+          </ul>
+          <a href="contact.html" class="btn btn-gold btn-sm">Book Local</a>
+        </div>
+
+        <!-- Airport Transfer -->
+        <div class="service-detail-card reveal d1">
+          <div class="service-detail-icon">✈️</div>
+          <h3 class="service-detail-title">Airport Transfers</h3>
+          <p class="service-detail-desc">Reliable pickups and drops to and from major airports. We monitor your flight
+            to ensure our driver is there right on time, every time.</p>
+          <ul class="service-features">
+            <li>Punctual pickups & drops</li>
+            <li>Meet & Greet service available</li>
+            <li>Help with luggage</li>
+            <li>Fixed, transparent pricing</li>
+          </ul>
+          <a href="contact.html" class="btn btn-gold btn-sm">Book Airport Trip</a>
+        </div>
+
+        <!-- Corporate -->
+        <div class="service-detail-card reveal d2">
+          <div class="service-detail-icon">💼</div>
+          <h3 class="service-detail-title">Corporate Travel</h3>
+          <p class="service-detail-desc">Dedicated travel solutions for businesses. We provide premium sedans and SUVs
+            for executives, clients, and corporate events.</p>
+          <ul class="service-features">
+            <li>Monthly billing available</li>
+            <li>Priority booking for businesses</li>
+            <li>Dedicated account manager</li>
+            <li>Premium fleet options</li>
+          </ul>
+          <a href="contact.html" class="btn btn-gold btn-sm">Corporate Inquiry</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING TABLE -->
+  <section class="section-pad" style="background:var(--gray-50);">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Pricing Guide</div>
+        <h2 class="section-title">Transparent <span>Service Rates</span></h2>
+        <p class="section-desc">Brief overview of our base rates. For exact quotes, please contact us.</p>
+      </div>
+
+      <div class="pricing-table-wrap reveal">
+        <table class="pricing-table">
+          <thead>
+            <tr>
+              <th>Service Type</th>
+              <th>Sedan (Dezire/Amaze)</th>
+              <th>Ertiga (6+1 Seater)</th>
+              <th>Innova (7+1 Seater)</th>
+              <th>Innova Crysta</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Local (8h / 80km)</td>
+              <td>₹2,000/-</td>
+              <td>₹2,700/-</td>
+              <td>₹3,500/-</td>
+              <td>₹4,200/-</td>
+            </tr>
+            <tr>
+              <td>Local (12h / 120km)</td>
+              <td>₹2,800/-</td>
+              <td>₹3,600/-</td>
+              <td>₹4,500/-</td>
+              <td>₹5,500/-</td>
+            </tr>
+            <tr>
+              <td>Outstation (per km)</td>
+              <td>₹11/-</td>
+              <td>₹13/-</td>
+              <td>₹16/-</td>
+              <td>₹18/-</td>
+            </tr>
+            <tr>
+              <td>Extra Hour</td>
+              <td>₹150/-</td>
+              <td>₹150/-</td>
+              <td>₹150/-</td>
+              <td>₹150/-</td>
+            </tr>
+            <tr>
+              <td>Airport Drop</td>
+              <td class="price-call">Ask for Quote</td>
+              <td class="price-call">Ask for Quote</td>
+              <td class="price-call">Ask for Quote</td>
+              <td class="price-call">Ask for Quote</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="terms-card reveal" style="margin-top:40px;">
+        <h4 style="margin-bottom:15px;">📌 Important Billing Information</h4>
+        <div class="terms-grid">
+          <li>Tolls, Parking, Border Tax are paid by the customer.</li>
+          <li>Night Charges (after 11 PM) are ₹150 extra.</li>
+          <li>Driver Allowance for outstation is ₹300 per day.</li>
+          <li>Minimum 300km per day charged for outstation trips.</li>
+          <li>GST (12%) will be applicable on the final bill.</li>
+          <li>Kilometers are calculated from Garage to Garage.</li>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="cta-banner">
+    <div class="container">
+      <h2>Special Requirements?</h2>
+      <p>If you need a custom travel plan or have a large group, we're here to help.</p>
+      <div class="cta-btns">
+        <a href="contact.html" class="btn btn-navy">📞 Get a Custom Quote</a>
+        <a href="tours.html" class="btn btn-outline" style="border-color:var(--navy);color:var(--navy);">🗺️ View Tour
+          Packages</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand-logo">
+            <div class="brand-icon">🚖</div>
+            <div>
+              <div class="brand-name">TechFinitys Travels</div>
+              <div class="brand-sub">Premium Travel Service</div>
+            </div>
+          </div>
+          <p class="footer-desc">Your trusted travel partner across India with premium cab booking, safe drivers, and
+            transparent pricing.</p>
+          <div class="social-links">
+            <a href="#" class="social-link">f</a><a href="#" class="social-link">𝕏</a><a href="#"
+              class="social-link">📸</a><a href="#" class="social-link">💬</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Useful Links</h5>
+          <div class="footer-links"><a href="index.html">Home</a><a href="about.html">About Us</a><a
+              href="services.html">Services</a><a href="tours.html">Tours</a><a href="contact.html">Contact</a></div>
+        </div>
+        <div class="footer-col">
+          <h5>Quick Links</h5>
+          <div class="footer-links"><a href="services.html">One Way Outstation</a><a href="services.html">Round
+              Trip</a><a href="services.html">Local Rental</a><a href="services.html">Airport Transfer</a><a
+              href="contact.html">Privacy Policy</a></div>
+        </div>
+        <div class="footer-col">
+          <h5>Contact Info</h5>
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div class="contact-info"><strong>Address</strong>20* Kunj Solitaire, Delux Char Rasta, Nizampura
+              Road,Pensionpura, Nizampura, Vadodara, Gujarat 390002</div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📧</div>
+            <div class="contact-info"><strong>Email</strong><a href="mailto:contact@techfinitys.com"
+                style="color:var(--gold);">contact@techfinitys.com</a></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div class="contact-info"><strong>Phone</strong><a href="tel:+911234567890" style="color:var(--gold);">+91
+                12345 67890</a></div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 <a href="index.html">TechFinitys Travels</a>. All Rights Reserved.</p>
+        <p>Designed with ❤️ for techfinitys travel</p>
+      </div>
+    </div>
+  </footer>
+  <button id="scrollTop" aria-label="Scroll to top">↑</button>
+  <script src="js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Spiritual and scenic tour packages across India. Visit Somnath, Dwarka, Pavagadh, Ambaji and more." />
+  <title>Tour Packages – Techfinitys</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚖</text></svg>">
+  <style>
+    .tours-hero {
+      background: linear-gradient(rgba(10, 15, 44, 0.7), rgba(10, 15, 44, 0.7)), url('https://images.unsplash.com/photo-1548013146-72479768bbaa?auto=format&fit=crop&q=80&w=1200');
+      background-size: cover;
+      background-position: center;
+    }
+
+    .tour-list-item {
+      display: grid;
+      grid-template-columns: 350px 1fr;
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      margin-bottom: 40px;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid rgba(0, 0, 0, 0.05);
+      transition: var(--transition);
+    }
+
+    .tour-list-item:hover {
+      transform: translateY(-8px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .tour-list-img {
+      position: relative;
+      height: 100%;
+      min-height: 280px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 6rem;
+    }
+
+    .tour-list-content {
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .tour-list-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 15px;
+    }
+
+    .tour-list-title {
+      font-family: 'Poppins', sans-serif;
+      font-size: 1.8rem;
+      font-weight: 800;
+      color: var(--navy);
+    }
+
+    .tour-list-price {
+      font-family: 'Poppins', sans-serif;
+      font-size: 1.6rem;
+      font-weight: 800;
+      color: var(--gold-dark);
+    }
+
+    .tour-list-price span {
+      font-size: 0.9rem;
+      color: var(--gray-500);
+      font-weight: 500;
+    }
+
+    .tour-list-meta {
+      display: flex;
+      gap: 20px;
+      color: var(--gray-500);
+      font-size: 0.9rem;
+      margin-bottom: 20px;
+      font-weight: 500;
+    }
+
+    .tour-list-meta span {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .tour-list-desc {
+      color: var(--gray-500);
+      line-height: 1.8;
+      margin-bottom: 25px;
+      flex-grow: 1;
+    }
+
+    .tour-list-footer {
+      display: flex;
+      gap: 15px;
+      align-items: center;
+    }
+
+    @media (max-width: 900px) {
+      .tour-list-item {
+        grid-template-columns: 1fr;
+      }
+
+      .tour-list-img {
+        min-height: 220px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .tour-list-header {
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .tour-list-title {
+        font-size: 1.5rem;
+      }
+
+      .tour-list-footer {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .tour-list-footer a {
+        width: 100%;
+        text-align: center;
+        box-sizing: border-box;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-icon">🚖</div>
+        <div class="logo-text">
+          <div class="brand">TechFinitys</div>
+          <div class="tagline">Premium Travels</div>
+        </div>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="tours.html" class="active">Tours</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <a href="contact.html" class="btn btn-gold nav-cta btn-sm">📞 Book Now</a>
+      <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="index.html">🏠 Home</a>
+    <a href="about.html">🏢 About Us</a>
+    <a href="services.html">🚗 Services</a>
+    <a href="tours.html">🗺️ Tour Packages</a>
+    <a href="contact.html">📞 Contact</a>
+    <a href="contact.html" class="btn btn-gold">Book Your Ride</a>
+  </div>
+
+  <!-- PAGE HERO -->
+  <div class="page-hero">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Home</a><span>/</span>Tour Packages</div>
+      <h1>Spiritual & <span>Scenic Tours</span></h1>
+      <p>Hand-picked travel experiences to India's most divine and breathtaking destinations.</p>
+    </div>
+  </div>
+
+  <!-- TOUR LIST -->
+  <section class="section-pad">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Explore Packages</div>
+        <h2 class="section-title">Discover <span>Your Next Journey</span></h2>
+        <p class="section-desc">Clean cars, safe drivers, and well-planned itineraries for a peaceful travel experience.
+        </p>
+      </div>
+
+      <!-- Somnath -->
+      <div class="tour-list-item reveal">
+        <div class="tour-list-img" style="background:linear-gradient(135deg,#e8f5e9,#81c784);">🔱</div>
+        <div class="tour-list-content">
+          <div class="tour-list-header">
+            <h3 class="tour-list-title">Somnath Temple Tour</h3>
+            <div class="tour-list-price">₹3,999/- <span>(Start Price)</span></div>
+          </div>
+          <div class="tour-list-meta">
+            <span>🕒 2 Nights / 3 Days</span>
+            <span>📍 Start: Vadodara/Ahmedabad</span>
+            <span>⭐ Best Seller</span>
+          </div>
+          <p class="tour-list-desc">Experience the divine presence at the 'Eternal Shrine'. The Somnath temple is the
+            first among the twelve Aatya Jyotirlinga shrines of Shiva. Our package includes a comfortable sedan/SUV,
+            professional driver, and local assistance to make your pilgrimage seamless.</p>
+          <div class="tour-list-footer">
+            <a href="contact.html" class="btn btn-gold">Book This Tour</a>
+            <a href="contact.html" class="btn btn-outline"
+              style="border-color:var(--gray-300);color:var(--gray-700);">View Highlights</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dwarka -->
+      <div class="tour-list-item reveal">
+        <div class="tour-list-img" style="background:linear-gradient(135deg,#e3f2fd,#64b5f6);">🐚</div>
+        <div class="tour-list-content">
+          <div class="tour-list-header">
+            <h3 class="tour-list-title">Dwarka Dham Pilgrimage</h3>
+            <div class="tour-list-price">₹4,499/- <span>(Start Price)</span></div>
+          </div>
+          <div class="tour-list-meta">
+            <span>🕒 2 Nights / 3 Days</span>
+            <span>📍 Start: AH/Vadodara</span>
+            <span>⛵ Incl. Bet Dwarka</span>
+          </div>
+          <p class="tour-list-desc">Visit the Kingdom of Lord Krishna. One of the Char Dhams, Dwarka is a city steeped
+            in spiritual history. Our tour covers Dwarkadhish Temple, Nageshwar Jyotirlinga, Gopi Talav, and the scenic
+            boat ride to Bet Dwarka.</p>
+          <div class="tour-list-footer">
+            <a href="contact.html" class="btn btn-gold">Book This Tour</a>
+            <a href="contact.html" class="btn btn-outline"
+              style="border-color:var(--gray-300);color:var(--gray-700);">View Highlights</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pavagadh -->
+      <div class="tour-list-item reveal">
+        <div class="tour-list-img" style="background:linear-gradient(135deg,#fff8e1,#ffd54f);">⛰️</div>
+        <div class="tour-list-content">
+          <div class="tour-list-header">
+            <h3 class="tour-list-title">Pavagadh & Champaner</h3>
+            <div class="tour-list-price">₹2,799/- <span>(Start Price)</span></div>
+          </div>
+          <div class="tour-list-meta">
+            <span>🕒 1 Night / 2 Days</span>
+            <span>📍 Local Pickup</span>
+            <span>🏛️ UNESCO Site</span>
+          </div>
+          <p class="tour-list-desc">A perfect blend of spirituality and history. Climb the sacred Pavagadh hill to visit
+            the Mahakali temple and explore the Champaner-Pavagadh Archaeological Park, a UNESCO World Heritage site
+            featuring stunning ancient architecture.</p>
+          <div class="tour-list-footer">
+            <a href="contact.html" class="btn btn-gold">Book This Tour</a>
+            <a href="contact.html" class="btn btn-outline"
+              style="border-color:var(--gray-300);color:var(--gray-700);">View Highlights</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Ambaji -->
+      <div class="tour-list-item reveal">
+        <div class="tour-list-img" style="background:linear-gradient(135deg,#fce4ec,#f06292);">🙏</div>
+        <div class="tour-list-content">
+          <div class="tour-list-header">
+            <h3 class="tour-list-title">Ambaji Shakti Peeth Tour</h3>
+            <div class="tour-list-price">₹3,299/- <span>(Start Price)</span></div>
+          </div>
+          <div class="tour-list-meta">
+            <span>🕒 1 Night / 2 Days</span>
+            <span>📍 North Gujarat</span>
+            <span>🏔️ Aravalli Range</span>
+          </div>
+          <p class="tour-list-desc">Visit one of the 51 Shakti Peethas. Ambaji is a significant pilgrimage site for
+            Hindus, located in the Banskantha district. Experience the serene atmosphere and the divine energy of the
+            Shriryantra temple.</p>
+          <div class="tour-list-footer">
+            <a href="contact.html" class="btn btn-gold">Book This Tour</a>
+            <a href="contact.html" class="btn btn-outline"
+              style="border-color:var(--gray-300);color:var(--gray-700);">View Highlights</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Custom -->
+      <div class="tour-list-item reveal" style="background:linear-gradient(135deg,var(--navy),var(--navy-mid));">
+        <div class="tour-list-img">🗺️</div>
+        <div class="tour-list-content">
+          <div class="tour-list-header">
+            <h3 class="tour-list-title" style="color:var(--white);">Custom Tour Package</h3>
+            <div class="tour-list-price" style="color:var(--gold);">Flexible</div>
+          </div>
+          <p class="tour-list-desc" style="color:rgba(255,255,255,0.6);">Have a specific destination in mind? We can
+            create a tailor-made itinerary just for you, whether it's the Rann of Kutch, Statue of Unity, or an
+            all-Gujarat darshan.</p>
+          <div class="tour-list-footer">
+            <a href="contact.html" class="btn btn-gold">Plan My Custom Tour</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand-logo">
+            <div class="brand-icon">🚖</div>
+            <div>
+              <div class="brand-name">TechFinitys Travels</div>
+              <div class="brand-sub">Premium Travel Service</div>
+            </div>
+          </div>
+          <p class="footer-desc">Your trusted travel partner across India with premium cab booking, safe drivers, and
+            transparent pricing.</p>
+          <div class="social-links">
+            <a href="#" class="social-link">f</a><a href="#" class="social-link">𝕏</a><a href="#"
+              class="social-link">📸</a><a href="#" class="social-link">💬</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Useful Links</h5>
+          <div class="footer-links"><a href="index.html">Home</a><a href="about.html">About Us</a><a
+              href="services.html">Services</a><a href="tours.html">Tours</a><a href="contact.html">Contact</a></div>
+        </div>
+        <div class="footer-col">
+          <h5>Quick Links</h5>
+          <div class="footer-links"><a href="services.html">One Way Outstation</a><a href="services.html">Round
+              Trip</a><a href="services.html">Local Rental</a><a href="services.html">Airport Transfer</a><a
+              href="contact.html">Privacy Policy</a></div>
+        </div>
+        <div class="footer-col">
+          <h5>Contact Info</h5>
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div class="contact-info"><strong>Address</strong>20* Kunj Solitaire, Delux Char Rasta, Nizampura
+              Road,Pensionpura, Nizampura, Vadodara, Gujarat 390002</div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📧</div>
+            <div class="contact-info"><strong>Email</strong><a href="mailto:contact@techfinitys.com"
+                style="color:var(--gold);">contact@techfinitys.com</a></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div class="contact-info"><strong>Phone</strong><a href="tel:+911234567890" style="color:var(--gold);">+91
+                12345 67890</a></div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 <a href="index.html">TechFinitys Travels</a>. All Rights Reserved.</p>
+        <p>Designed with ❤️ for techfinitys travel</p>
+      </div>
+    </div>
+  </footer>
+  <button id="scrollTop" aria-label="Scroll to top">↑</button>
+  <script src="js/main.js"></script>
+</body>
+
+</html>

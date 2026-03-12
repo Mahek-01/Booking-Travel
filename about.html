@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Learn about TechFinitys Travels – India's trusted cab booking service. Our story, mission, and values." />
+  <title>About Us – TechFinitys Travels</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚖</text></svg>">
+  <style>
+    .about-story {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 70px;
+      align-items: center;
+    }
+
+    .story-visual {
+      position: relative;
+    }
+
+    .story-visual .main-box {
+      background: linear-gradient(135deg, var(--navy), var(--navy-mid));
+      border-radius: var(--radius-xl);
+      padding: 60px 40px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .story-visual .main-box::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at top right, rgba(247, 201, 72, 0.15), transparent 65%);
+    }
+
+    .story-visual .car-emoji {
+      font-size: 7rem;
+      display: block;
+      margin-bottom: 16px;
+      position: relative;
+    }
+
+    .story-visual .est-badge {
+      position: absolute;
+      top: -16px;
+      right: -16px;
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      color: var(--navy);
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Poppins', sans-serif;
+      font-weight: 800;
+      font-size: 1.2rem;
+      box-shadow: var(--shadow-gold);
+    }
+
+    .story-visual .est-badge span {
+      font-size: 0.6rem;
+      font-weight: 600;
+    }
+
+    .story-text h2 {
+      font-family: 'Poppins', sans-serif;
+      font-size: 2.2rem;
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 18px;
+      line-height: 1.2;
+    }
+
+    .story-text h2 span {
+      color: var(--gold-dark);
+    }
+
+    .story-text p {
+      color: var(--gray-500);
+      line-height: 1.9;
+      margin-bottom: 16px;
+      font-size: 1rem;
+    }
+
+    .values-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+
+    .value-card {
+      background: var(--white);
+      border: 1px solid rgba(0, 0, 0, 0.06);
+      border-radius: var(--radius-lg);
+      padding: 36px 28px;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+    }
+
+    .value-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .value-icon {
+      font-size: 2.5rem;
+      margin-bottom: 16px;
+    }
+
+    .value-card h3 {
+      font-family: 'Poppins', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+
+    .value-card p {
+      font-size: 0.85rem;
+      color: var(--gray-500);
+      line-height: 1.7;
+    }
+
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+    }
+
+    .team-card {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      text-align: center;
+      transition: var(--transition);
+    }
+
+    .team-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .team-avatar {
+      height: 140px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 4rem;
+    }
+
+    .team-body {
+      padding: 20px;
+    }
+
+    .team-name {
+      font-family: 'Poppins', sans-serif;
+      font-weight: 700;
+      color: var(--navy);
+      font-size: 0.95rem;
+      margin-bottom: 4px;
+    }
+
+    .team-role {
+      font-size: 0.78rem;
+      color: var(--gold-dark);
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .team-bio {
+      font-size: 0.8rem;
+      color: var(--gray-500);
+    }
+
+    @media (max-width: 768px) {
+      .about-story {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .values-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 480px) {
+      .team-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-icon">🚖</div>
+        <div class="logo-text">
+          <div class="brand">TechFinitys</div>
+          <div class="tagline">Premium Travels</div>
+        </div>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html" class="active">About</a>
+        <a href="services.html">Services</a>
+        <a href="tours.html">Tours</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <a href="contact.html" class="btn btn-gold nav-cta btn-sm">📞 Book Now</a>
+      <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="index.html">🏠 Home</a>
+    <a href="about.html">🏢 About Us</a>
+    <a href="services.html">🚗 Services</a>
+    <a href="tours.html">🗺️ Tour Packages</a>
+    <a href="contact.html">📞 Contact</a>
+    <a href="contact.html" class="btn btn-gold">Book Your Ride</a>
+  </div>
+
+  <!-- PAGE HERO -->
+  <div class="page-hero">
+    <div class="container" style="position:relative;z-index:1;">
+      <div class="breadcrumb"><a href="index.html">Home</a><span>/</span>About Us</div>
+      <h1>About <span>TechFinitys Travels</span></h1>
+      <p>Your trusted travel partner since 2016, delivering safe and comfortable journeys across India.</p>
+    </div>
+  </div>
+
+  <!-- OUR STORY -->
+  <section class="section-pad">
+    <div class="container">
+      <div class="about-story">
+        <div class="story-visual reveal-left">
+          <div class="main-box">
+            <div class="est-badge">2016<span>EST.</span></div>
+            <span class="car-emoji">🚖</span>
+            <div
+              style="font-family:'Poppins',sans-serif;color:var(--white);font-size:1.1rem;font-weight:700;position:relative;">
+              Trusted Travels Since 2016</div>
+            <div style="color:rgba(255,255,255,0.55);font-size:0.85rem;margin-top:8px;position:relative;">Vadodara,
+              Gujarat • India</div>
+          </div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px;">
+            <div
+              style="background:var(--gray-50);border-radius:var(--radius-md);padding:22px;text-align:center;border:1px solid var(--gray-100);">
+              <div style="font-family:'Poppins',sans-serif;font-size:1.8rem;font-weight:800;color:var(--gold-dark);">
+                5000+</div>
+              <div style="font-size:0.78rem;color:var(--gray-500);">Happy Clients</div>
+            </div>
+            <div
+              style="background:var(--gray-50);border-radius:var(--radius-md);padding:22px;text-align:center;border:1px solid var(--gray-100);">
+              <div style="font-family:'Poppins',sans-serif;font-size:1.8rem;font-weight:800;color:var(--gold-dark);">
+                1276+</div>
+              <div style="font-size:0.78rem;color:var(--gray-500);">5-Star Reviews</div>
+            </div>
+          </div>
+        </div>
+        <div class="story-text reveal-right">
+          <div class="section-tag">Our Story</div>
+          <h2>Journeys Built on <span>Trust & Excellence</span></h2>
+          <p>Founded in 2016 in the heart of Vadodara, Gujarat, SwiftRide Travels began with a simple vision: to make
+            travel across India safe, comfortable, and accessible to everyone.</p>
+          <p>What started as a small fleet of 3 vehicles has grown into a premium cab service with over 15 meticulously
+            maintained vehicles serving thousands of satisfied passengers every month.</p>
+          <p>We take pride in our professional driver team, all of whom are carefully vetted, trained, and dedicated to
+            delivering the best in-car experience possible — every single ride.</p>
+          <div style="display:flex;gap:16px;margin-top:28px;flex-wrap:wrap;">
+            <a href="tours.html" class="btn btn-gold">Explore Our Tours</a>
+            <a href="contact.html" class="btn btn-outline">Get in Touch</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALUES -->
+  <section class="section-pad" style="background:var(--gray-50);">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Our Values</div>
+        <h2 class="section-title">What We <span>Stand For</span></h2>
+        <p class="section-desc">The core principles that guide every ride we provide.</p>
+      </div>
+      <div class="values-grid">
+        <div class="value-card reveal d1">
+          <div class="value-icon">🤝</div>
+          <h3>Trust & Reliability</h3>
+          <p>We build lasting relationships through consistent, dependable service you can always count on.</p>
+        </div>
+        <div class="value-card reveal d2">
+          <div class="value-icon">🛡️</div>
+          <h3>Safety First</h3>
+          <p>All vehicles GPS-tracked. Drivers background-verified. Your safety is our highest priority.</p>
+        </div>
+        <div class="value-card reveal d3">
+          <div class="value-icon">💎</div>
+          <h3>Premium Quality</h3>
+          <p>Clean, sanitized, well-maintained vehicles with professional, courteous drivers at all times.</p>
+        </div>
+        <div class="value-card reveal d4">
+          <div class="value-icon">💰</div>
+          <h3>Transparent Pricing</h3>
+          <p>No hidden charges, no surprises. What you see is exactly what you pay — always.</p>
+        </div>
+        <div class="value-card reveal" style="transition-delay:0.5s;">
+          <div class="value-icon">⏰</div>
+          <h3>Always On Time</h3>
+          <p>We respect your schedule. Our drivers arrive early so you never miss an appointment.</p>
+        </div>
+        <div class="value-card reveal" style="transition-delay:0.6s;">
+          <div class="value-icon">🌟</div>
+          <h3>Customer Delight</h3>
+          <p>We go beyond expectations to ensure every client leaves with a smile and a great memory.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section class="section-pad">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Our Team</div>
+        <h2 class="section-title">The People Behind <span>Every Ride</span></h2>
+        <p class="section-desc">Meet our dedicated team committed to making every journey exceptional.</p>
+      </div>
+      <div class="team-grid">
+        <div class="team-card reveal d1">
+          <div class="team-avatar" style="background:linear-gradient(135deg,#e3f2fd,#bbdefb);">👨‍💼</div>
+          <div class="team-body">
+            <div class="team-name">Prem Bhai</div>
+            <div class="team-role">Founder & CEO</div>
+            <div class="team-bio">Visionary leader with 10+ years in the travel industry, passionate about redefining
+              travel comfort.</div>
+          </div>
+        </div>
+        <div class="team-card reveal d2">
+          <div class="team-avatar" style="background:linear-gradient(135deg,#e8f5e9,#c8e6c9);">👨‍✈️</div>
+          <div class="team-body">
+            <div class="team-name">XYZ Bhai</div>
+            <div class="team-role">Senior Driver</div>
+            <div class="team-bio">Experienced, courteous driver known for safe navigation and warm hospitality.</div>
+          </div>
+        </div>
+        <div class="team-card reveal d3">
+          <div class="team-avatar" style="background:linear-gradient(135deg,#fff3e0,#ffe0b2);">👨‍🔧</div>
+          <div class="team-body">
+            <div class="team-name">XYZ Bhai</div>
+            <div class="team-role">Fleet Manager</div>
+            <div class="team-bio">Ensures all vehicles are maintained to the highest standards of quality and
+              cleanliness.</div>
+          </div>
+        </div>
+        <div class="team-card reveal d4">
+          <div class="team-avatar" style="background:linear-gradient(135deg,#f3e5f5,#ce93d8);">👩‍💻</div>
+          <div class="team-body">
+            <div class="team-name">Support Team</div>
+            <div class="team-role">24/7 Customer Care</div>
+            <div class="team-bio">Available round the clock to assist with bookings, queries, and on-road support.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="cta-banner">
+    <div class="container">
+      <h2>Join Thousands of Happy Travellers</h2>
+      <p>Experience the SwiftRide difference — book your premium cab today.</p>
+      <div class="cta-btns">
+        <a href="contact.html" class="btn btn-navy">📞 Book Now</a>
+        <a href="services.html" class="btn btn-outline" style="border-color:var(--navy);color:var(--navy);">🚗 Our
+          Services</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand-logo">
+            <div class="brand-icon">🚖</div>
+            <div>
+              <div class="brand-name">TechFinitys Travels</div>
+              <div class="brand-sub">Premium Travel Service</div>
+            </div>
+          </div>
+          <p class="footer-desc">Your trusted travel partner across India with premium cab booking, safe drivers, and
+            transparent pricing.</p>
+          <div class="social-links">
+            <a href="#" class="social-link">f</a><a href="#" class="social-link">𝕏</a><a href="#"
+              class="social-link">📸</a><a href="#" class="social-link">💬</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Useful Links</h5>
+          <div class="footer-links"><a href="index.html">Home</a><a href="about.html">About Us</a><a
+              href="services.html">Services</a><a href="tours.html">Tours</a><a href="contact.html">Contact</a></div>
+        </div>
+        <div class="footer-col">
+          <h5>Quick Links</h5>
+          <div class="footer-links"><a href="services.html">One Way Outstation</a><a href="services.html">Round
+              Trip</a><a href="services.html">Local Rental</a><a href="services.html">Airport Transfer</a><a
+              href="contact.html">Privacy Policy</a></div>
+        </div>
+        <div class="footer-col">
+          <h5>Contact Info</h5>
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div class="contact-info"><strong>Address</strong>20* Kunj Solitaire, Delux Char Rasta, Nizampura
+              Road,Pensionpura, Nizampura, Vadodara, Gujarat 390002</div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📧</div>
+            <div class="contact-info"><strong>Email</strong><a href="mailto:contact@techfinitys.com"
+                style="color:var(--gold);">contact@techfinitys.com</a></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div class="contact-info"><strong>Phone</strong><a href="tel:+911234567890" style="color:var(--gold);">+91
+                12345 67890</a></div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 <a href="index.html">TechFinitys Travels</a>. All Rights Reserved.</p>
+        <p>Designed with ❤️ for techfinitys travel</p>
+      </div>
+    </div>
+  </footer>
+  <button id="scrollTop" aria-label="Scroll to top">↑</button>
+  <script src="js/main.js"></script>
+</body>
+
+</html>

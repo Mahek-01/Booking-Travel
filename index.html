@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Book premium cab & taxi services across India. One-way, outstation, local rentals & tour packages. Safe, reliable, affordable travel." />
+  <title>TechFinitys Travels – Best Cab Booking & Taxi Service in India</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚖</text></svg>">
+</head>
+
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-icon">🚖</div>
+        <div class="logo-text">
+          <div class="brand">TechFinitys</div>
+          <div class="tagline">Premium Travels</div>
+        </div>
+      </a>
+      <div class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="tours.html">Tours</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <a href="contact.html" class="btn btn-gold nav-cta btn-sm">📞 Book Now</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-nav" id="mobileNav">
+    <a href="index.html">🏠 Home</a>
+    <a href="about.html">🏢 About Us</a>
+    <a href="services.html">🚗 Services</a>
+    <a href="tours.html">🗺️ Tour Packages</a>
+    <a href="contact.html">📞 Contact</a>
+    <a href="contact.html" class="btn btn-gold">Book Your Ride</a>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section id="hero">
+    <div class="hero-slides">
+      <!-- Slide 1 -->
+      <div class="hero-slide active">
+        <div class="bg slide-bg-1"></div>
+        <div class="overlay"></div>
+        <!-- Decorative SVG car -->
+        <svg class="hero-car-svg" viewBox="0 0 640 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="60" y="140" width="520" height="120" rx="30" fill="white" opacity=".9" />
+          <rect x="130" y="70" width="340" height="120" rx="22" fill="white" opacity=".85" />
+          <circle cx="170" cy="270" r="38" fill="#0a0f2c" stroke="white" stroke-width="8" />
+          <circle cx="170" cy="270" r="18" fill="#f7c948" />
+          <circle cx="470" cy="270" r="38" fill="#0a0f2c" stroke="white" stroke-width="8" />
+          <circle cx="470" cy="270" r="18" fill="#f7c948" />
+          <rect x="140" y="90" width="140" height="80" rx="10" fill="#a8d8ea" opacity=".7" />
+          <rect x="300" y="90" width="150" height="80" rx="10" fill="#a8d8ea" opacity=".6" />
+          <rect x="20" y="180" width="80" height="35" rx="8" fill="#f7c948" opacity=".9" />
+          <rect x="540" y="180" width="80" height="35" rx="8" fill="#f7c948" opacity=".9" />
+        </svg>
+      </div>
+      <!-- Slide 2 -->
+      <div class="hero-slide">
+        <div class="bg slide-bg-2"></div>
+        <div class="overlay"></div>
+      </div>
+      <!-- Slide 3 -->
+      <div class="hero-slide">
+        <div class="bg slide-bg-3"></div>
+        <div class="overlay"></div>
+      </div>
+    </div>
+
+    <!-- Hero Content -->
+    <div style="position:relative;z-index:2;width:100%;height:100%;display:flex;align-items:center;">
+      <div class="hero-content">
+        <div class="hero-text">
+          <div class="hero-badge">⭐ India's Most Trusted Cab Service</div>
+          <h1 class="hero-title">
+            Travel Smarter,
+            <span class="highlight">Arrive Better.</span>
+          </h1>
+          <p class="hero-subtitle">Book outstation cabs, local taxi rentals, and premium tour packages across India.
+            Safe drivers, clean vehicles, transparent pricing — every ride.</p>
+          <div class="hero-btns">
+            <a href="#booking-strip" class="btn btn-gold">🚗 Book a Ride</a>
+            <a href="tours.html" class="btn btn-outline">🗺️ Explore Tours</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide Controls -->
+    <div class="hero-arrows">
+      <button class="hero-arrow" id="prevSlide">&#8592;</button>
+      <button class="hero-arrow" id="nextSlide">&#8594;</button>
+    </div>
+    <div class="hero-indicators">
+      <div class="hero-dot active"></div>
+      <div class="hero-dot"></div>
+      <div class="hero-dot"></div>
+    </div>
+  </section>
+
+  <!-- ===== BOOKING FORM ===== -->
+  <div id="booking-strip" style="position:relative;background:var(--gray-50);">
+    <div class="booking-form-wrap reveal">
+      <div class="form-group">
+        <label>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <circle cx="12" cy="12" r="3" />
+            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" />
+          </svg>
+          From City
+        </label>
+        <input type="text" placeholder="e.g. Ahmedabad" />
+      </div>
+      <div class="form-group">
+        <label>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <circle cx="12" cy="12" r="3" />
+            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" />
+          </svg>
+          To City
+        </label>
+        <input type="text" placeholder="e.g. Surat" />
+      </div>
+      <div class="form-group">
+        <label>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <rect x="3" y="4" width="18" height="18" rx="2" />
+            <line x1="16" y1="2" x2="16" y2="6" />
+            <line x1="8" y1="2" x2="8" y2="6" />
+            <line x1="3" y1="10" x2="21" y2="10" />
+          </svg>
+          Date
+        </label>
+        <input type="date" />
+      </div>
+      <div class="form-group">
+        <label>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M5 17H3a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11a2 2 0 0 1 2 2v3" />
+            <rect x="9" y="11" width="14" height="10" rx="1" />
+            <circle cx="12" cy="16" r="1" />
+            <circle cx="19" cy="16" r="1" />
+          </svg>
+          Vehicle
+        </label>
+        <select>
+          <option>Hatchback</option>
+          <option>Sedan</option>
+          <option>Ertiga / MPV</option>
+          <option>Innova / SUV</option>
+          <option>Innova Crysta</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+          </svg>
+          Trip Type
+        </label>
+        <select>
+          <option>One Way</option>
+          <option>Round Trip</option>
+          <option>Local Rental</option>
+          <option>Airport Drop</option>
+        </select>
+      </div>
+      <a href="contact.html" class="btn btn-gold">Search Cabs →</a>
+    </div>
+  </div>
+
+  <!-- ===== STATS ===== -->
+  <section id="stats">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-card reveal d1">
+          <div class="stat-number" data-target="15" data-suffix="+">0</div>
+          <div class="stat-label">Premium Vehicles</div>
+        </div>
+        <div class="stat-card reveal d2">
+          <div class="stat-number" data-target="1276" data-suffix="+">0</div>
+          <div class="stat-label">5-Star Reviews</div>
+        </div>
+        <div class="stat-card reveal d3">
+          <div class="stat-number" data-target="5000" data-suffix="+">0</div>
+          <div class="stat-label">Happy Clients</div>
+        </div>
+        <div class="stat-card reveal d4">
+          <div class="stat-number" data-target="17" data-suffix="">0</div>
+          <div class="stat-label">Awards Won</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURES ===== -->
+  <section id="features" class="section-pad">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Why Choose Us</div>
+        <h2 class="section-title">Our <span>Facilities</span></h2>
+        <p class="section-desc">We make every journey comfortable, safe, and hassle-free with our premium travel
+          services.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card reveal d1">
+          <div class="feature-icon">📍</div>
+          <h3 class="feature-title">Easy Pickup Booking</h3>
+          <p class="feature-desc">Enter your pickup location and get matched with the nearest available premium vehicle
+            instantly.</p>
+        </div>
+        <div class="feature-card reveal d2">
+          <div class="feature-icon">🧠</div>
+          <h3 class="feature-title">Plan Smart Before You Book</h3>
+          <p class="feature-desc">Compare rates, vehicle options, and packages to find the best deal that fits your
+            needs and budget.</p>
+        </div>
+        <div class="feature-card reveal d3">
+          <div class="feature-icon">💰</div>
+          <h3 class="feature-title">Budget-Friendly Fares</h3>
+          <p class="feature-desc">Transparent pricing with zero hidden charges. Get the best rates with our online taxi
+            booking service.</p>
+        </div>
+        <div class="feature-card reveal d4">
+          <div class="feature-icon">🛡️</div>
+          <h3 class="feature-title">Advanced Safety</h3>
+          <p class="feature-desc">All our cabs are equipped with GPS tracking, sanitized interiors, and professional
+            verified drivers.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CAB PACKAGES ===== -->
+  <section id="packages" class="section-pad">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Pricing</div>
+        <h2 class="section-title">Our Cab <span>Packages</span></h2>
+        <p class="section-desc">Choose the perfect package for your journey. Transparent rates, no hidden charges.</p>
+      </div>
+
+      <!-- Tabs -->
+      <div class="packages-tabs">
+        <button class="tab-btn active" data-tab="tab-sedan">🚗 Sedan</button>
+        <button class="tab-btn" data-tab="tab-ertiga">🚙 Ertiga</button>
+        <button class="tab-btn" data-tab="tab-innova">🚐 Innova</button>
+        <button class="tab-btn" data-tab="tab-crysta">⭐ Innova Crysta</button>
+      </div>
+
+      <!-- Sedan -->
+      <div class="packages-content active" id="tab-sedan">
+        <div class="package-card reveal">
+          <div class="package-duration">12 Hours / 120 km</div>
+          <div class="package-name">Sedan Package</div>
+          <div class="package-kms">Comfortable & economical choice for city and outstation</div>
+          <div class="package-price-row"><span class="price-label">Base Rate</span><span
+              class="price-value">₹2,800/-</span></div>
+          <div class="package-price-row"><span class="price-label">Extra Km Charge</span><span
+              class="price-value">₹11/km</span></div>
+          <div class="package-price-row"><span class="price-label">Extra Hour Charge</span><span
+              class="price-value">₹150/hr</span></div>
+          <div class="package-cta"><a href="contact.html" class="btn btn-gold btn-sm">Book This Package →</a></div>
+        </div>
+        <div class="package-card reveal d2">
+          <div class="package-duration">8 Hours / 80 km</div>
+          <div class="package-name">Sedan Package</div>
+          <div class="package-kms">Perfect for local sightseeing and short city trips</div>
+          <div class="package-price-row"><span class="price-label">Base Rate</span><span
+              class="price-value">₹2,000/-</span></div>
+          <div class="package-price-row"><span class="price-label">Extra Km Charge</span><span
+              class="price-value">₹11/km</span></div>
+          <div class="package-price-row"><span class="price-label">Extra Hour Charge</span><span
+              class="price-value">₹150/hr</span></div>
+          <div class="package-cta"><a href="contact.html" class="btn btn-gold btn-sm">Book This Package →</a></div>
+        </div>
+      </div>
+
+      <!-- Ertiga -->
+      <div class="packages-content" id="tab-ertiga">
+        <div class="package-card reveal">
+          <div class="package-duration">12 Hours / 120 km</div>
+          <div class="package-name">Ertiga Package</div>
+          <div class="package-kms">Spacious 7-seater ideal for family trips</div>
+          <div class="package-price-row"><span class="price-label">Base Rate</span><span
+              class="price-value">₹3,600/-</span></div>
+          <div class="package-price-row"><span class="price-label">Extra Km Charge</span><span
+              class="price-value">₹13/km</span></div>
+          <div class="package-price-row"><span class="price-label">Extra Hour Charge</span><span
+              class="price-value">₹150/hr</span></div>
+          <div class="package-cta"><a href="contact.html" class="btn btn-gold btn-sm">Book This Package →</a></div>
+        </div>
+        <div class="package-card reveal d2">
+          <div class="package-duration">8 Hours / 80 km</div>
+          <div class="package-name">Ertiga Package</div>
+          <div class="package-kms">Great value for group city travel</div>
+          <div class="package-price-row"><span class="price-label">Base Rate</span><span
+              class="price-value">₹2,700/-</span></div>
+          <div class="package-price-row"><span class="price-label">Extra Km Charge</span><span
+              class="price-value">₹13/km</span></div>
+          <div class="package-price-row"><span class="price-label">Extra Hour Charge</span><span
+              class="price-value">₹150/hr</span></div>
+          <div class="package-cta"><a href="contact.html" class="btn btn-gold btn-sm">Book This Package →</a></div>
+        </div>
+      </div>
+
+      <!-- Innova -->
+      <div class="packages-content" id="tab-innova">
+        <div class="package-card reveal">
+          <div class="package-duration">12 Hours / 120 km</div>
+          <div class="package-name">Innova & Marazzo</div>
+          <div class="package-kms">Premium 8-seater SUV for comfortable group travel</div>
+          <div class="package-price-row"><span class="price-label">Base Rate</span><span
+              class="price-value">₹4,500/-</span></div>
+          <div class="package-price-row"><span class="price-label">Extra Km Charge</span><span
+              class="price-value">₹16/km</span></div>
+          <div class="package-price-row"><span class="price-label">Extra Hour Charge</span><span
+              class="price-value">₹150/hr</span></div>
+          <div class="package-cta"><a href="contact.html" class="btn btn-gold btn-sm">Book This Package →</a></div>
+        </div>
+        <div class="package-card reveal d2">
+          <div class="package-duration">8 Hours / 80 km</div>
+          <div class="package-name">Innova & Marazzo</div>
+          <div class="package-kms">Spacious and powerful for local city journeys</div>
+          <div class="package-price-row"><span class="price-label">Base Rate</span><span
+              class="price-value">₹3,500/-</span></div>
+          <div class="package-price-row"><span class="price-label">Extra Km Charge</span><span
+              class="price-value">₹16/km</span></div>
+          <div class="package-price-row"><span class="price-label">Extra Hour Charge</span><span
+              class="price-value">₹150/hr</span></div>
+          <div class="package-cta"><a href="contact.html" class="btn btn-gold btn-sm">Book This Package →</a></div>
+        </div>
+      </div>
+
+      <!-- Crysta -->
+      <div class="packages-content" id="tab-crysta">
+        <div class="package-card reveal">
+          <div class="package-duration">12 Hours / 120 km</div>
+          <div class="package-name">Innova Crysta</div>
+          <div class="package-kms">Top-tier luxury SUV for the ultimate travel experience</div>
+          <div class="package-price-row"><span class="price-label">Base Rate</span><span
+              class="price-value">₹5,500/-</span></div>
+          <div class="package-price-row"><span class="price-label">Extra Km Charge</span><span
+              class="price-value">₹18/km</span></div>
+          <div class="package-price-row"><span class="price-label">Extra Hour Charge</span><span
+              class="price-value">₹150/hr</span></div>
+          <div class="package-cta"><a href="contact.html" class="btn btn-gold btn-sm">Book This Package →</a></div>
+        </div>
+        <div class="package-card reveal d2">
+          <div class="package-duration">8 Hours / 80 km</div>
+          <div class="package-name">Innova Crysta</div>
+          <div class="package-kms">Unmatched luxury for business and special occasions</div>
+          <div class="package-price-row"><span class="price-label">Base Rate</span><span
+              class="price-value">₹4,200/-</span></div>
+          <div class="package-price-row"><span class="price-label">Extra Km Charge</span><span
+              class="price-value">₹18/km</span></div>
+          <div class="package-price-row"><span class="price-label">Extra Hour Charge</span><span
+              class="price-value">₹150/hr</span></div>
+          <div class="package-cta"><a href="contact.html" class="btn btn-gold btn-sm">Book This Package →</a></div>
+        </div>
+      </div>
+
+      <!-- Terms -->
+      <div class="terms-card reveal">
+        <h4>📋 Terms & Conditions</h4>
+        <div class="terms-grid">
+          <li>Minimum 300km charge for outstation trips</li>
+          <li>₹300 driver allowance applicable</li>
+          <li>₹150 night charge after 11:00 PM</li>
+          <li>Time & km charged garage to garage</li>
+          <li>Toll, parking & border tax extra</li>
+          <li>GST 12% extra on all packages</li>
+          <li>Payment terms: bill within 15 days</li>
+          <li>Items left in car at client's risk</li>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== POPULAR ROUTES ===== -->
+  <section id="routes" class="section-pad">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Popular Routes</div>
+        <h2 class="section-title">Featured <span>One-Way Cabs</span></h2>
+        <p class="section-desc">Our most booked routes at the best rates. Hatchback, Sedan, and SUV options available.
+        </p>
+      </div>
+      <div class="routes-grid">
+        <div class="route-card reveal d1">
+          <div class="route-img">
+            <div class="route-bg" style="background:linear-gradient(135deg,#e8f5e9,#c8e6c9);">🏙️</div>
+            <div class="route-km-badge">122 km</div>
+          </div>
+          <div class="route-body">
+            <div class="route-title">Ahmedabad → Bharuch Cab</div>
+            <div class="route-prices">
+              <div class="price-row"><span class="price-type">🚗 Hatchback</span><span class="price-amt">₹2,799</span>
+              </div>
+              <div class="price-row"><span class="price-type">🚙 Sedan</span><span class="price-amt">₹3,199</span></div>
+              <div class="price-row"><span class="price-type">🚐 SUV</span><span class="price-amt">₹3,999</span></div>
+            </div>
+            <a href="contact.html" class="btn btn-gold btn-sm" style="width:100%;justify-content:center;">Book Now</a>
+          </div>
+        </div>
+        <div class="route-card reveal d2">
+          <div class="route-img">
+            <div class="route-bg" style="background:linear-gradient(135deg,#e3f2fd,#bbdefb);">🌊</div>
+            <div class="route-km-badge">286 km</div>
+          </div>
+          <div class="route-body">
+            <div class="route-title">Ahmedabad → Jamnagar Cab</div>
+            <div class="route-prices">
+              <div class="price-row"><span class="price-type">🚗 Hatchback</span><span class="price-amt">₹3,299</span>
+              </div>
+              <div class="price-row"><span class="price-type">🚙 Sedan</span><span class="price-amt">₹3,999</span></div>
+              <div class="price-row"><span class="price-type">🚐 SUV</span><span class="price-amt">₹4,499</span></div>
+            </div>
+            <a href="contact.html" class="btn btn-gold btn-sm" style="width:100%;justify-content:center;">Book Now</a>
+          </div>
+        </div>
+        <div class="route-card reveal d3">
+          <div class="route-img">
+            <div class="route-bg" style="background:linear-gradient(135deg,#fff3e0,#ffe0b2);">🌅</div>
+            <div class="route-km-badge">196 km</div>
+          </div>
+          <div class="route-body">
+            <div class="route-title">Ahmedabad → Rajkot Cab</div>
+            <div class="route-prices">
+              <div class="price-row"><span class="price-type">🚗 Hatchback</span><span class="price-amt">₹2,199</span>
+              </div>
+              <div class="price-row"><span class="price-type">🚙 Sedan</span><span class="price-amt">₹2,499</span></div>
+              <div class="price-row"><span class="price-type">🚐 SUV</span><span class="price-amt">₹3,499</span></div>
+            </div>
+            <a href="contact.html" class="btn btn-gold btn-sm" style="width:100%;justify-content:center;">Book Now</a>
+          </div>
+        </div>
+        <div class="route-card reveal d4">
+          <div class="route-img">
+            <div class="route-bg" style="background:linear-gradient(135deg,#f3e5f5,#e1bee7);">🌸</div>
+            <div class="route-km-badge">171 km</div>
+          </div>
+          <div class="route-body">
+            <div class="route-title">Ahmedabad → Bhavnagar Cab</div>
+            <div class="route-prices">
+              <div class="price-row"><span class="price-type">🚗 Hatchback</span><span class="price-amt">₹2,499</span>
+              </div>
+              <div class="price-row"><span class="price-type">🚙 Sedan</span><span class="price-amt">₹2,999</span></div>
+              <div class="price-row"><span class="price-type">🚐 SUV</span><span class="price-amt">₹3,499</span></div>
+            </div>
+            <a href="contact.html" class="btn btn-gold btn-sm" style="width:100%;justify-content:center;">Book Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TOUR PACKAGES ===== -->
+  <section id="tours" class="section-pad">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Tours</div>
+        <h2 class="section-title">Available <span>Tour Packages</span></h2>
+        <p class="section-desc">Explore India's most beautiful spiritual and scenic destinations with our curated
+          packages.</p>
+      </div>
+      <div class="tours-grid">
+        <div class="tour-card reveal d1">
+          <div class="tour-img">
+            <div class="tour-bg" style="background:linear-gradient(135deg,#e8f5e9,#a5d6a7);">🛕</div>
+            <div class="tour-badge">🕉️ Spiritual</div>
+          </div>
+          <div class="tour-body">
+            <div class="tour-title">Somnath Temple Tour</div>
+            <div class="tour-desc">Visit one of the 12 Jyotirlinga shrines. Spiritual journey to the divine coastal
+              temple of Gujarat.</div>
+            <div class="tour-meta">
+              <div class="tour-price">₹3,999/-</div>
+              <div class="tour-nights">2 Nights / 3 Days</div>
+            </div>
+            <a href="contact.html" class="btn btn-gold btn-sm" style="width:100%;justify-content:center;">Book Now</a>
+          </div>
+        </div>
+        <div class="tour-card reveal d2">
+          <div class="tour-img">
+            <div class="tour-bg" style="background:linear-gradient(135deg,#e3f2fd,#90caf9);">🐚</div>
+            <div class="tour-badge">🚩 Pilgrimage</div>
+          </div>
+          <div class="tour-body">
+            <div class="tour-title">Dwarka Dham Tour</div>
+            <div class="tour-desc">One of the Char Dhams of Hinduism. A sacred coastal city and divine pilgrimage
+              destination.</div>
+            <div class="tour-meta">
+              <div class="tour-price">₹4,499/-</div>
+              <div class="tour-nights">2 Nights / 3 Days</div>
+            </div>
+            <a href="contact.html" class="btn btn-gold btn-sm" style="width:100%;justify-content:center;">Book Now</a>
+          </div>
+        </div>
+        <div class="tour-card reveal d3">
+          <div class="tour-img">
+            <div class="tour-bg" style="background:linear-gradient(135deg,#fff8e1,#ffcc02);">⛰️</div>
+            <div class="tour-badge">🏔️ Hill Top</div>
+          </div>
+          <div class="tour-body">
+            <div class="tour-title">Pavagadh Hill Tour</div>
+            <div class="tour-desc">Ancient hill fort and UNESCO heritage site with the Mahakali temple at its peak.
+            </div>
+            <div class="tour-meta">
+              <div class="tour-price">₹2,799/-</div>
+              <div class="tour-nights">1 Night / 2 Days</div>
+            </div>
+            <a href="contact.html" class="btn btn-gold btn-sm" style="width:100%;justify-content:center;">Book Now</a>
+          </div>
+        </div>
+        <div class="tour-card reveal d4">
+          <div class="tour-img">
+            <div class="tour-bg" style="background:linear-gradient(135deg,#fce4ec,#f48fb1);">🙏</div>
+            <div class="tour-badge">🛕 Temple</div>
+          </div>
+          <div class="tour-body">
+            <div class="tour-title">Ambaji Temple Tour</div>
+            <div class="tour-desc">One of the 51 Shakti Peethas, nestled in the Aravalli Range — a favourite pilgrimage
+              in Gujarat.</div>
+            <div class="tour-meta">
+              <div class="tour-price">₹3,299/-</div>
+              <div class="tour-nights">1 Night / 2 Days</div>
+            </div>
+            <a href="contact.html" class="btn btn-gold btn-sm" style="width:100%;justify-content:center;">Book Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section id="testimonials" class="section-pad">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Reviews</div>
+        <h2 class="section-title" style="color:var(--white);">What Our <span>Clients Say</span></h2>
+        <p class="section-desc" style="color:rgba(255,255,255,0.55);">Thousands of happy travellers trust SwiftRide for
+          safe, comfortable journeys.</p>
+      </div>
+    </div>
+    <div class="testimonials-track-wrap">
+      <div class="testimonials-track" id="testiTrack">
+        <!-- Original cards -->
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Superb experience from start to finish. Very easy to deal with. Will definitely use
+            again!"</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:linear-gradient(135deg,#f7c948,#e0a800);color:#0a0f2c;">UP</div>
+            <div>
+              <div class="testi-name">Umang Patel</div>
+              <div class="testi-location">Ahmedabad</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Your service and reliability made a long stressful journey end positively. Will use
+            again!"</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:linear-gradient(135deg,#4fc3f7,#0288d1);color:white;">KJ</div>
+            <div>
+              <div class="testi-name">Krishna Jiyani</div>
+              <div class="testi-location">Vadodara</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Driver was really helpful. Excellent service, great car, and very professional
+            throughout."</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:linear-gradient(135deg,#a5d6a7,#388e3c);color:white;">AN</div>
+            <div>
+              <div class="testi-name">Anand Nai</div>
+              <div class="testi-location">Surat</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Clean and sanitised vehicle, no extra hidden charges. 24/7 response service. Highly
+            recommended!"</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:linear-gradient(135deg,#ce93d8,#7b1fa2);color:white;">VK</div>
+            <div>
+              <div class="testi-name">Vijay Kumar</div>
+              <div class="testi-location">Rajkot</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"On time, good response, very well maintained vehicle. First time use but will always
+            prefer now!"</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:linear-gradient(135deg,#ffab91,#e64a19);color:white;">MS</div>
+            <div>
+              <div class="testi-name">Manoj Singh</div>
+              <div class="testi-location">Bharuch</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Excellent car condition. Driver is well behaved, driving is safe and sound. Highly
+            recommend!"</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:linear-gradient(135deg,#80cbc4,#00796b);color:white;">AK</div>
+            <div>
+              <div class="testi-name">Alpesh Kumar</div>
+              <div class="testi-location">Gandhinagar</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"New Ertiga, comfortable with seat belts. Driver Hariom was courteous. Overall excellent
+            service!"</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:linear-gradient(135deg,#f48fb1,#c2185b);color:white;">AA</div>
+            <div>
+              <div class="testi-name">Aquacel Agri</div>
+              <div class="testi-location">Ahmedabad</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Exceptional service! Incredibly kind and polite. Truly deserves 5-star rating from a
+            frequent traveler."</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:linear-gradient(135deg,#bcaaa4,#5d4037);color:white;">PV</div>
+            <div>
+              <div class="testi-name">Mr. Prabhakaran V</div>
+              <div class="testi-location">Bangalore</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Very good service, timely car. Deliverables as per schedule. Will recommend to
+            everyone!"</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:linear-gradient(135deg,#b3e5fc,#0277bd);color:white;">SA</div>
+            <div>
+              <div class="testi-name">Sunit Agarwal</div>
+              <div class="testi-location">Vadodara</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Best travel agent in Vadodara. Reliable company. Best and sober drivers. Clean cars.
+            Truly wonderful!"</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:linear-gradient(135deg,#dce775,#827717);color:white;">HS</div>
+            <div>
+              <div class="testi-name">Hemant Sawhney</div>
+              <div class="testi-location">Vadodara</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Very professional and safe driver. Good cars. Overall great experience. Will book
+            again!"</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:linear-gradient(135deg,#e1bee7,#6a1b9a);color:white;">ST</div>
+            <div>
+              <div class="testi-name">Shweta Tapadia</div>
+              <div class="testi-location">Anand</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Fantastic service! Neat car, excellent driver, soft spoken, knowledgeable. Will go
+            again with them!"</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:linear-gradient(135deg,#ffcc80,#ef6c00);color:white;">AG</div>
+            <div>
+              <div class="testi-name">Anuj Gurudasani</div>
+              <div class="testi-location">Ahmedabad</div>
+            </div>
+          </div>
+        </div>
+        <!-- Duplicated for seamless loop -->
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Superb experience from start to finish. Very easy to deal with. Will definitely use
+            again!"</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:linear-gradient(135deg,#f7c948,#e0a800);color:#0a0f2c;">UP</div>
+            <div>
+              <div class="testi-name">Umang Patel</div>
+              <div class="testi-location">Ahmedabad</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Your service and reliability made a long stressful journey end positively. Will use
+            again!"</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:linear-gradient(135deg,#4fc3f7,#0288d1);color:white;">KJ</div>
+            <div>
+              <div class="testi-name">Krishna Jiyani</div>
+              <div class="testi-location">Vadodara</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Driver was really helpful. Excellent service, great car, and very professional
+            throughout."</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:linear-gradient(135deg,#a5d6a7,#388e3c);color:white;">AN</div>
+            <div>
+              <div class="testi-name">Anand Nai</div>
+              <div class="testi-location">Surat</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Clean and sanitised vehicle, no extra hidden charges. 24/7 response service. Highly
+            recommended!"</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:linear-gradient(135deg,#ce93d8,#7b1fa2);color:white;">VK</div>
+            <div>
+              <div class="testi-name">Vijay Kumar</div>
+              <div class="testi-location">Rajkot</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Excellent car condition. Driver is well behaved, driving is safe and sound. Highly
+            recommend!"</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:linear-gradient(135deg,#80cbc4,#00796b);color:white;">AK</div>
+            <div>
+              <div class="testi-name">Alpesh Kumar</div>
+              <div class="testi-location">Gandhinagar</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA BANNER ===== -->
+  <section id="cta-banner">
+    <div class="container">
+      <h2>Ready for Your Next Journey?</h2>
+      <p>Book your cab now and experience safe, comfortable, and affordable travel across India.</p>
+      <div class="cta-btns">
+        <a href="contact.html" class="btn btn-navy">📞 Book Your Ride Now</a>
+        <a href="tours.html" class="btn btn-outline" style="border-color:var(--navy);color:var(--navy);">🗺️ View All
+          Tours</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand-logo">
+            <div class="brand-icon">🚖</div>
+            <div>
+              <div class="brand-name">TechFinitys Travels</div>
+              <div class="brand-sub">Premium Travel Service</div>
+            </div>
+          </div>
+          <p class="footer-desc">Your trusted travel partner across India. We offer premium cab booking services with
+            professional drivers, clean vehicles, and transparent pricing.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" title="Facebook">f</a>
+            <a href="#" class="social-link" title="Twitter">𝕏</a>
+            <a href="#" class="social-link" title="Instagram">📸</a>
+            <a href="#" class="social-link" title="WhatsApp">💬</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Useful Links</h5>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Our Services</a>
+            <a href="tours.html">Tour Packages</a>
+            <a href="contact.html">Contact Us</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Quick Links</h5>
+          <div class="footer-links">
+            <a href="services.html">One Way Outstation</a>
+            <a href="services.html">Round Trip</a>
+            <a href="services.html">Local Rental</a>
+            <a href="services.html">Airport Transfer</a>
+            <a href="contact.html">Privacy Policy</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Contact Info</h5>
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div class="contact-info"><strong>Address</strong>20* Kunj Solitaire, Delux Char Rasta, Nizampura
+              Road,Pensionpura, Nizampura, Vadodara, Gujarat 390002</div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📧</div>
+            <div class="contact-info"><strong>Email</strong><a href="contact@techfinitys.com"
+                style="color:var(--gold);">contact@techfinitys.com</a></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div class="contact-info"><strong>Phone</strong><a href="tel:+911234567890" style="color:var(--gold);">+91
+                12345 67890</a></div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 <a href="index.html">TechFinitys Travels</a>. All Rights Reserved.</p>
+        <p>Designed with ❤️ for techfinitys travel experiences</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll To Top -->
+  <button id="scrollTop" aria-label="Scroll to top">↑</button>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>

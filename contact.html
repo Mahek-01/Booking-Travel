@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Contact Techfinitys Travels – Book your premium cab or tour package today. We are available 24/7." />
+  <title>Contact Us – TechFinitys Travels</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚖</text></svg>">
+  <style>
+    .contact-wrapper {
+      display: grid;
+      grid-template-columns: 1fr 1.5fr;
+      gap: 40px;
+    }
+
+    .contact-sidebar {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .contact-info-card {
+      background: var(--white);
+      padding: 30px;
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-sm);
+      border: 1px solid rgba(0, 0, 0, 0.05);
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+    }
+
+    .contact-info-card .icon {
+      width: 54px;
+      height: 54px;
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      color: var(--navy);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      flex-shrink: 0;
+    }
+
+    .contact-info-card .text h4 {
+      font-family: 'Poppins', sans-serif;
+      font-size: 1.1rem;
+      color: var(--navy);
+      margin-bottom: 5px;
+    }
+
+    .contact-info-card .text p,
+    .contact-info-card .text a {
+      color: var(--gray-500);
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+
+    .contact-info-card .text a:hover {
+      color: var(--gold-dark);
+    }
+
+    .form-card {
+      background: var(--white);
+      padding: 50px;
+      border-radius: var(--radius-xl);
+      box-shadow: var(--shadow-md);
+      border: 1px solid rgba(0, 0, 0, 0.03);
+    }
+
+    .contact-form {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+
+    .form-full {
+      grid-column: span 2;
+    }
+
+    .contact-form label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--gray-700);
+      margin-bottom: 8px;
+    }
+
+    .contact-form input,
+    .contact-form select,
+    .contact-form textarea {
+      width: 100%;
+      padding: 14px 18px;
+      border: 2px solid var(--gray-100);
+      background: var(--gray-50);
+      border-radius: var(--radius-sm);
+      font-size: 0.95rem;
+      transition: var(--transition);
+      outline: none;
+    }
+
+    .contact-form input:focus,
+    .contact-form select:focus,
+    .contact-form textarea:focus {
+      border-color: var(--gold);
+      background: var(--white);
+      box-shadow: 0 0 0 4px rgba(247, 201, 72, 0.1);
+    }
+
+    .contact-form textarea {
+      height: 140px;
+      resize: none;
+    }
+
+    .map-section {
+      margin-top: 80px;
+      height: 450px;
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+    }
+
+    @media (max-width: 900px) {
+      .contact-wrapper {
+        grid-template-columns: 1fr;
+      }
+
+      .form-card {
+        padding: 30px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .contact-form {
+        grid-template-columns: 1fr;
+      }
+
+      .form-full {
+        grid-column: span 1;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-icon">🚖</div>
+        <div class="logo-text">
+          <div class="brand">TechFinitys</div>
+          <div class="tagline">Premium Travels</div>
+        </div>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="tours.html">Tours</a>
+        <a href="contact.html" class="active">Contact</a>
+      </div>
+      <a href="contact.html" class="btn btn-gold nav-cta btn-sm">📞 Book Now</a>
+      <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="index.html">🏠 Home</a>
+    <a href="about.html">🏢 About Us</a>
+    <a href="services.html">🚗 Services</a>
+    <a href="tours.html">🗺️ Tour Packages</a>
+    <a href="contact.html">📞 Contact</a>
+    <a href="contact.html" class="btn btn-gold">Book Your Ride</a>
+  </div>
+
+  <!-- PAGE HERO -->
+  <div class="page-hero">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Home</a><span>/</span>Contact Us</div>
+      <h1>Get In <span>Touch</span></h1>
+      <p>Have questions or ready to book? Our friendly team is here to help you 24/7.</p>
+    </div>
+  </div>
+
+  <!-- CONTACT SECTION -->
+  <section class="section-pad">
+    <div class="container">
+      <div class="contact-wrapper">
+
+        <!-- Contact Info Sidebar -->
+        <div class="contact-sidebar reveal-left">
+          <div class="section-tag">Contact Info</div>
+          <h2 class="section-title" style="text-align:left;">Let's <span>Talk</span></h2>
+
+          <div class="contact-info-card">
+            <div class="icon">📍</div>
+            <div class="text">
+              <h4>Office Address</h4>
+              <p>20* Kunj Solitaire, Delux Char Rasta, Nizampura Road, Pensionpura, Nizampura, Vadodara, Gujarat 390002
+              </p>
+            </div>
+          </div>
+
+          <div class="contact-info-card">
+            <div class="icon">📞</div>
+            <div class="text">
+              <h4>Phone Numbers</h4>
+              <p><a href="tel:+919428058141">+91 12345 67890</a></p>
+              <p><a href="tel:+919409893929">+91 98765 43210</a></p>
+            </div>
+          </div>
+
+          <div class="contact-info-card">
+            <div class="icon">📧</div>
+            <div class="text">
+              <h4>Email Support</h4>
+              <p><a href="contact@techfinitys.com">contact@techfinitys.com</a></p>
+              <p><a href="contact@techfinitys.com">booking@contact.com</a></p>
+              <!-- <p><a href="mailto:booking@swiftridetravels.in">booking@swiftridetravels.in</a></p> -->
+            </div>
+          </div>
+
+          <div class="contact-info-card">
+            <div class="icon">🕒</div>
+            <div class="text">
+              <h4>Working Hours</h4>
+              <p>Mon - Sun: 24 Hours Available</p>
+              <p>Emergency Support: Always Open</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Booking / Inquiry Form -->
+        <div class="contact-form-side reveal-right">
+          <div class="form-card">
+            <h3 style="font-family:'Poppins',sans-serif;font-size:1.6rem;color:var(--navy);margin-bottom:8px;">Send us a
+              Message</h3>
+            <p style="color:var(--gray-500);font-size:0.95rem;margin-bottom:40px;">Fill out the form below and we'll get
+              back to you within 30 minutes.</p>
+
+            <form class="contact-form" action="#"
+              onsubmit="alert('Thank you for your inquiry! This is a demo site. In a live production, this form would send an email to you.'); return false;">
+              <div class="form-group">
+                <label>Full Name</label>
+                <input type="text" placeholder="Your Name" required />
+              </div>
+              <div class="form-group">
+                <label>Phone Number</label>
+                <input type="tel" placeholder="12345 67890" required />
+              </div>
+              <div class="form-group">
+                <label>Pick-up City</label>
+                <input type="text" placeholder="e.g. Vadodara" required />
+              </div>
+              <div class="form-group">
+                <label>Drop-off City</label>
+                <input type="text" placeholder="e.g. Ahmedabad" required />
+              </div>
+              <div class="form-group form-full">
+                <label>Service Type</label>
+                <select>
+                  <option>One Way Outstation</option>
+                  <option>Round Trip Outstation</option>
+                  <option>Local Rental (8h/12h)</option>
+                  <option>Tour Package Inquiry</option>
+                  <option>Corporate Inquiry</option>
+                </select>
+              </div>
+              <div class="form-group form-full">
+                <label>Your Message (Optional)</label>
+                <textarea placeholder="Any special requests or specific requirements?"></textarea>
+              </div>
+              <div class="form-full">
+                <button type="submit" class="btn btn-gold" style="width:100%;justify-content:center;padding:18px;">Send
+                  Inquiry Now →</button>
+              </div>
+            </form>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- MAP SECTION -->
+      <div class="map-section reveal">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d118147.82106509657!2d73.10304675402035!3d22.273468903117548!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395fc8ab91a3ddab%3A0xac39d3bfe1473fb8!2zVmFkb2RhcmEsIEd1amFyYXQ!5e0!3m2!1sen!2sin!4v1716301234567!5m2!1sen!2sin"
+          width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand-logo">
+            <div class="brand-icon">🚖</div>
+            <div>
+              <div class="brand-name">TechFinitys Travels</div>
+              <div class="brand-sub">Premium Travel Service</div>
+            </div>
+          </div>
+          <p class="footer-desc">Your trusted travel partner across India with premium cab booking, safe drivers, and
+            transparent pricing.</p>
+          <div class="social-links">
+            <a href="#" class="social-link">f</a><a href="#" class="social-link">𝕏</a><a href="#"
+              class="social-link">📸</a><a href="#" class="social-link">💬</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Useful Links</h5>
+          <div class="footer-links"><a href="index.html">Home</a><a href="about.html">About Us</a><a
+              href="services.html">Services</a><a href="tours.html">Tours</a><a href="contact.html">Contact</a></div>
+        </div>
+        <div class="footer-col">
+          <h5>Quick Links</h5>
+          <div class="footer-links"><a href="services.html">One Way Outstation</a><a href="services.html">Round
+              Trip</a><a href="services.html">Local Rental</a><a href="services.html">Airport Transfer</a><a
+              href="contact.html">Privacy Policy</a></div>
+        </div>
+        <div class="footer-col">
+          <h5>Contact Info</h5>
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div class="contact-info"><strong>Address</strong>20* Kunj Solitaire, Delux Char Rasta, Nizampura
+              Road,Pensionpura, Nizampura, Vadodara, Gujarat 390002
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📧</div>
+            <div class="contact-info"><strong>Email</strong><a href="mailto:contact@techfinitys.com"
+                style="color:var(--gold);">contact@techfinitys.com</a></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div class="contact-info"><strong>Phone</strong><a href="tel:+911234567890" style="color:var(--gold);">+91
+                12345 67890</a></div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 <a href="index.html">TechFinitys Travels</a>. All Rights Reserved.</p>
+        <p>Designed with ❤️ for techfinitys travel</p>
+      </div>
+    </div>
+  </footer>
+  <button id="scrollTop" aria-label="Scroll to top">↑</button>
+  <script src="js/main.js"></script>
+</body>
+
+</html>
